@@ -1,0 +1,25 @@
+# Secrets
+ghcred.txt
+.env
+config.json
+secrets.py
+
+# Python compilation junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database files
+*.db
+bot_trading.db
+
+# Sensitive configurations and wallets
+config.json
+wallet.json
+
+# Environment / Secret files
+venv
+.DS_Store
+*.log
+ghcred.txt
